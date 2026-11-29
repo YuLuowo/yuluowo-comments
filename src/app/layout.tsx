@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { MonochromeCanvas } from "@/components/backgrounds/monochrome-canvas";
 import { Navbar } from "@/components/navbar";
 import "./globals.css";
 
@@ -31,7 +30,6 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
     >
       <body className="relative flex min-h-full flex-col">
-        <MonochromeCanvas />
         <Navbar />
         <div className="flex-1">{children}</div>
       </body>
